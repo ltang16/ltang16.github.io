@@ -7364,7 +7364,7 @@ textarea.form-control-lg {
 }
 
 .mb-5 {
-  margin-bottom: 3rem !important;
+  margin-bottom: 1rem !important; /* Shortened bottom margin since I have multiple paragraphs */
 }
 
 .mb-auto {
@@ -7661,6 +7661,15 @@ textarea.form-control-lg {
 
 .text-center {
   text-align: center !important;
+  display: flex; /* Added flex column display and padding because I was not a fan of the paragraphs being misaligned :) */
+  flex-direction: column;
+  align-items: center;
+  padding-top: 1rem;
+}
+
+#table-container {
+  display: flex;
+  justify-content: center;
 }
 
 .text-decoration-none {
